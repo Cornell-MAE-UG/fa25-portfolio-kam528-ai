@@ -200,6 +200,10 @@ In the full FEM model, the minimum safety factors between the attachment points 
 
 Aluminum 7075-T6 is recyclable, has excellent corrosion resistance and good machinability.
 
+### Design justification
+
+In the final design we replaced the baseline M42 steel with 7075-T6 aluminum and increased the handle length from 16 to 21 in. The aluminum’s lower Young’s modulus and the longer handle helped increase deflection, while changing the cross section from 0.45 × 0.50 in to 0.40 × 1.15 in reduced the hand-calculated bending stress from 35.56 to 19.57 ksi. We also added a 0.125 in fillet at the handle to drive the attachment point to reduce the local stress concentration in that area. The redesigned wrench weighed 0.99 lb, and the FEM predicted a load point deflection of 1.3466 in, which passes the needed 1.00 in minimum. The FEM safety factors fell below the targets near the drive attachment, but the measured probed handle stress factors met the strength, crack-growth, and fatigue safety-factor targets. In a future iteration, we would use hand calculations specific to that region of the drive handle-attachment to guide changes to its geometry.
+
 ## Reflection
 
 ### Design considerations
