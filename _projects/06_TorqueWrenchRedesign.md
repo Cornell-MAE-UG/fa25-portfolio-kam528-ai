@@ -93,7 +93,7 @@ We redesigned a torque wrench handle by changing its material and cross section,
 
 ### How do the FEM and hand-calculated maximum normal stresses compare?
 
-The FEM gave a maximum tensile stress of 54.75 ksi and a maximum compressive stress of -56.70 ksi in the z direction. This maximum tensile stress was 54% higher than the hand calculated bending stress of 35.56 ksi. Both of these peaks for the tensile and compressive stress are localized at the drive attachment, where the handle connects to the head. The hand calculation models the wrench as a uniform rectangular beam so it captures the nominal bending stress. The geometry and the way the drive is constrained to the handle could have produced the larger stress in the attachment areas. The max stress found in the handle with the probe tool was around 25 ksi which is 29.7% lower than the hand-calculated value.
+The FEM predicted a maximum tensile normal stress of 119.52 ksi and a minimum compressive normal stress of −83.10 ksi in the global 𝑧-direction. The peak tensile stress was 236% higher than the hand-calculated maximum bending stress of 35.56 ksi. Figure 1 shows that both FEM stress extremes occur near the drive attachment, where the handle meets the head. The hand calculation models the wrench as a uniform rectangular beam and uses σ = 𝑀𝑐/𝐼 to calculate the nominal bending stress at the outer surface. The FEM includes the change in geometry at the drive attachment and the local effect of the support constraint. These features can concentrate stress near the junction and help explain why the FEM peak is much higher than the nominal bending stress.
 
 ### How do the FEM and hand-calculated displacements compare?
 
