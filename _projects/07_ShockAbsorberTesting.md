@@ -4,7 +4,7 @@ title: Shock Absorber Testing and Suspension Modeling
 description: Dissection, dynamometer testing, and quarter-car and half-car modeling of Cornell Baja shock absorbers.
 image: /assets/images/shock-absorber-01.png
 imagealt: Genesis G series shock absorber and cross section
-thumbnail: /assets/images/shock-absorber-01.png
+thumbnail: /assets/images/shock-absorber-02.png
 technologies:
   - Shock dynamometer
   - MATLAB
@@ -19,6 +19,19 @@ technologies:
 .shock-table table { width: 100%; border-collapse: collapse; }
 .shock-table th, .shock-table td { border: 1px solid #859582; padding: 0.45rem 0.7rem; text-align: left; }
 .shock-table thead th { background: #d8e5cf; color: #17281c; }
+.shock-landscape {
+  display: block;
+  position: relative;
+  container-type: inline-size;
+  aspect-ratio: 643 / 444;
+}
+.shock-landscape img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 69.051322cqw;
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
 </style>
 
 *MAE 3260 Final Group Project*
@@ -48,7 +61,7 @@ We began by removing a G series shock from the Cornell Baja vehicle. Once the sh
 Removing the coils left the damping part of the shock isolated for the rest of the teardown. Before opening the shock body, we released the nitrogen precharge to depressurize the fluid.
 
 <figure class="shock-figure">
-<a href="{{ '/assets/images/shock-absorber-03.png' | relative_url }}"><img src="{{ '/assets/images/shock-absorber-03.png' | relative_url }}" alt="Complete shock directly after removal from vehicle and shock with coilover springs removed." loading="lazy"></a>
+<a class="shock-landscape" href="{{ '/assets/images/shock-absorber-03.png' | relative_url }}"><img src="{{ '/assets/images/shock-absorber-03.png' | relative_url }}" alt="Complete shock directly after removal from vehicle and shock with coilover springs removed." loading="lazy"></a>
 
 <figcaption><strong>Figure 3.</strong> Complete shock directly after removal from vehicle and shock with coilover springs removed.</figcaption>
 </figure>
