@@ -33,6 +33,22 @@ technologies:
   max-width: 100%;
   overflow-x: auto;
 }
+.torque-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.torque-table th,
+.torque-table td {
+  border: 1px solid #859582;
+  padding: 0.55rem 0.8rem;
+}
+.torque-table thead th {
+  background: #d8e5cf;
+  color: #17281c;
+}
+.torque-table tbody tr:nth-child(even) {
+  background: rgba(105, 130, 95, 0.09);
+}
 </style>
 
 We redesigned a torque wrench handle by changing its material and cross section, then compared beam calculations with static finite element analysis. The baseline used M42 steel. The redesigned handle used 7075-T6 aluminum and included a 0.125 in fillet at the drive transition.
@@ -186,21 +202,19 @@ Aluminum 7075-T6 is recyclable, has excellent corrosion resistance and good mach
 
 ## Reflection
 
-This design would clearly be just a first step. A lot of other factors would come into the process and a lot to know. Address the questions below with a few lines for each question.
-
-### 1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
+### Design considerations
 
 In a design that would be manufactured and sold, environmental considerations that would have to be taken into account are if the material is recyclable and if manufacturing the product causes a lot of harm to the environment. Economic considerations include that the design must be cheap to design while still remaining structurally sound in order to make a profit. Safety considerations include that the wrench should have rounded edges, as sharp edges could cause users to get cut. Aesthetic considerations include the dimensions of the wrench, ensuring that it is easy to grip and easy to use.
 
 
-### 2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?
+### Manufacturing, cost, and testing
 
 To fully design, cost and manufacture the torque wrench I would need to have a full understanding of how I would manufacture the wrench, including how to machine the part and what tolerances are required for the material that I am using. I would also need to include labour and equipment costs in addition to the cost of the material. Finally I would also need to do a lot of testing on the wrench in order to determine that it is safe to use and achieves its purpose.
 
-### 3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?
+### Learning through mentoring and prototyping
 
 I would acquire necessary knowledge and skills by working on projects together with other, more experienced engineers and learn from them how the manufacturing process works and how to discover flaws in my designs. I would also make sure to manufacture and test multiple prototypes of my design until I am sure that it meets the requirements.
 
-### 4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
+### Lifelong learning
 
 Lifelong learning is important for engineers because the more projects you work on, the more successful and unsuccessful designs you are exposed to. Being exposed to different projects allows engineers to identify potential areas of failure and improvement more quickly because they may have seen something similar work or fail in the past. I envision myself approaching continuous learning by working on a variety of different projects together with other engineers, gaining hands-on experience while exchanging knowledge with the other engineers on my team.
