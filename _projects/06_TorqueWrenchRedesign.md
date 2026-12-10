@@ -93,15 +93,15 @@ We redesigned a torque wrench handle by changing its material and cross section,
 
 ### How do the FEM and hand-calculated maximum normal stresses compare?
 
-The FEM predicted a maximum tensile normal stress of 96.16 ksi and a peak compressive normal stress of −81.32 ksi in the global z-direction. The peak tensile stress was 2.70 times the hand-calculated maximum bending stress of 35.56 ksi. As shown in Figure 1, both FEM stress extremes occur near the connection point between the handle and the drive.
+The FEM predicted a maximum tensile normal stress of 96.16 ksi and a peak compressive normal stress of −81.32 ksi in the 𝑧-direction. The peak tensile stress was 2.70 times the hand-calculated maximum bending stress of 35.56 ksi. As shown in Figure 1, both FEM stress extremes occur near the connection point between the handle and the drive.
 
 The hand calculation models the handle as a uniform rectangular beam and uses σ = 𝑀𝑐/𝐼 to estimate the nominal bending stress at the outer surface. In the FEM, the abrupt change in geometry at the drive junction concentrates stress in a small region, and the nearby fixed support can influence the size of that peak. This helps explain why the FEM predicts a much higher maximum. A mesh refinement study at the junction would show whether the peak stabilizes or continues to rise.
 
 ### How do the FEM and hand-calculated displacements compare?
 
-The FEM predicted a maximum total deformation of 0.4667 in at the loaded end of the handle, compared with a hand-calculated deflection of 0.421 in. The FEM value was 0.0457 in higher, a difference of 10.9% relative to the hand calculation.
+The FEM predicted a maximum total deformation of 0.4667in at the loaded end of the handle, compared with a hand-calculated deflection of 0.421 in. The FEM value was 0.0457in higher, a difference of 10.9% relative to the hand calculation.
 
-The hand calculation treats the 16 in handle as a cantilever that is perfectly fixed at its root. In the FEM, deformation near the drive connection can allow the handle root to rotate slightly. Even a small rotation can produce noticeable additional displacement over the length of the handle. The FEM plot reports total displacement magnitude, while the beam calculation gives displacement in the loading direction. The two deflection values are closer than the peak stress values because tip deflection reflects bending along the full handle, while the peak stress is especially sensitive to the geometry and constraint at the drive connection point.
+The hand calculation treats the 16in handle as a cantilever that is perfectly fixed at its root. In the FEM, deformation near the drive connection can allow the handle root to rotate slightly. Even a small rotation can produce noticeable additional displacement over the length of the handle. The two deflection values are closer than the peak stress values because tip deflection reflects bending along the full handle, while the peak stress is especially sensitive to the geometry and constraint at the drive connection point.
 
 ## Redesigned wrench
 
@@ -127,7 +127,7 @@ The hand calculation treats the 16 in handle as a cantilever that is perfectly f
 - Poisson’s ratio (ν) = 0.33
 - Yield strength (Sᵧ) = 66.7 × 10³ psi
 - Fracture toughness (K<sub>IC</sub>) = 24.2 × 10³ psi·√in
-- Fatigue strength at 10⁵ cycles = 30 × 10³ psi
+- Fatigue strength (Sfatigue) at 10⁵ cycles = 30 × 10³ psi
 
 ### FEM loads and boundary conditions
 
@@ -184,11 +184,11 @@ The hand calculation treats the 16 in handle as a cantilever that is perfectly f
 
 ### Discussion and analysis
 
-Figure 7 shows the maximum tensile normal stress in the z direction was 78.28 ksi and the maximum compressive normal stress was −80.95 ksi. Both peaks occurred near the drive attachment, which was outside the focus of our redesign and difficult to model in ANSYS. While assuming the high stress at the drive attachment was negligible for the comparison to the hand calculations, the maximum stress of the handle measured with the probe tool was approximately -12 ksi compressive stress around the bending on the handle. The hand calculation predicted a bending stress of 19.57 ksi. The magnitude of this handle probe reading is 39% lower than the 19.57 ksi hand calculated value.
+Figure 7 shows the maximum tensile normal stress in the z direction was 78.28 ksi and the maximum compressive normal stress was −80.95 ksi all around the attachment points of the drive, however the attachment point as it is not part of our design and it was difficult to model due to restrictions in ansys. While assuming the high stress at the drive attachment was negligible for the comparison to the hand calculations, the maximum stress of the handle measured with the probe tool was approximately -12 ksi compressive stress around the bending on the handle. The hand calculation predicted a bending stress of 19.57 ksi. This maximum normal stress in the FEM is 39% lower than the 19.57 ksi hand calculated value.
 
-The FEM showed a maximum total deformation of 1.3466 inches loaded at the end of the handle. This is 6.36% lower than the hand calculated value of 1.438 inches. The FEM and hand calculations both meet the requirement for minimum deflection of 1.00 inch.
+The FEM showed a maximum total deformation of 1.3466 inches loaded at the end of the handle. This 6.36% lower than the hand calculated value of 1.438 inches . The FEM and hand calculations both meet the requirement for minimum deflection of 1.00 inch the design.
 
-In the full FEM model, the minimum safety factors between the attachment points fall below the minimum requirements of the torque wrench. Due to the design analysis focusing on optimization of the handle of our final design we completed the base comparison to safety factor requirements to minimum safety factor values on all sides of the handle design. In the final design we used a 0.125 in fillet to reduce the stress concentration at the transition of the drive where the full-model safety factors were lowest. The minimum safety factors measured at the probed handle locations were 4.00 for crack growth, 4.77 for strength, and 1.86 for fatigue. These values exceed the respective targets of 2.00, 2.00, and 1.50 at those locations. The full model minima shown in Figures 9 through 11 were 0.815, 0.915, and 0.378, respectively. These results show that the probed handle locations meet the targets and that the full model contains  locations below them due to the high stress concentration at transition points to the drive attachment.
+In the FEM in the full model minimum stress factors between the attachment points fall below the minimum requirements of the torque wrench. Due to the design analysis focusing on optimization of the handle of our final design we completed the base comparison to safety factor requirements to minimum safety factor values on all sides of the handle design. In the final design we used a 0.125 in fillet to reduce the stress concentration at the transition of the drive where mull model stress factors were lowest.. The minimum safety factors measured at the probed handle locations were 4.00 for crack growth, 4.77 for strength, and 1.86 for fatigue. These values exceed the respective targets of 2.00, 2.00, and 1.50 at those locations. The full model minima shown in Figures 9 through 11 were 0.815, 0.915, and 0.378, respectively. These results show that the probed handle locations meet the targets and that the full model contains locations below them due to the high stress concentration at transition points to the drive attachment.
 
 <figure class="torque-figure">
   <a href="{{ '/assets/images/torque-wrench-011.png' | relative_url }}">
@@ -199,10 +199,10 @@ In the full FEM model, the minimum safety factors between the attachment points 
 
 ### Weight, material cost, and manufacturing considerations
 
-- Weight: 0.99 lb
+- Weight: 0.99lb
 - Material cost: $2.83
 
-Aluminum 7075-T6 is recyclable, has excellent corrosion resistance and good machinability.
+Aluminium 7075-T6 is recyclable, has excellent corrosion resistance and good machinability.
 
 ### Design justification
 
@@ -213,7 +213,6 @@ In the final design we replaced the baseline M42 steel with 7075-T6 aluminum and
 ### Design considerations
 
 In a design that would be manufactured and sold, environmental considerations that would have to be taken into account are if the material is recyclable and if manufacturing the product causes a lot of harm to the environment. Economic considerations include that the design must be cheap to design while still remaining structurally sound in order to make a profit. Safety considerations include that the wrench should have rounded edges, as sharp edges could cause users to get cut. Aesthetic considerations include the dimensions of the wrench, ensuring that it is easy to grip and easy to use.
-
 
 ### Manufacturing, cost, and testing
 
